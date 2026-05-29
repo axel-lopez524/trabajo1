@@ -1,9 +1,9 @@
 from clases.ciclos.ejercicio5 import sumatoria
-from clases.ciclos.ejercicio6 import Puntos
-from clases.ciclos.ejercicio7 import funciones
-from clases.ciclos.ejercicio8 import funciones
-from clases.ciclos.ejercicio9 import funciones
-from clases.ciclos.ejercicio10 import funciones
+from clases.ciclos.ejercicio6 import sumatoria
+from clases.ciclos.ejercicio7 import Tabla
+from clases.ciclos.ejercicio8 import Tabla
+from clases.ciclos.ejercicio9 import Palabra
+from clases.ciclos.ejercicio10 import Años
 from clases.ciclos.ejercicio11 import funciones
 from clases.ciclos.ejercicio12 import funciones
 from clases.ciclos.ejercicio13 import funciones
@@ -17,10 +17,20 @@ class Ciclos(object):
         
     def mostrar_menu_basicos(self):
         print('---MENU CICLOS---')
-        print('1- sumatoria')
-        print('2-distancia entre dos puntos')
-        print('3-calcular funcion')
-        print('4-volver al menu principal')
+        print('1- actividad5')
+        print('2-actividad6')
+        print('3-actividad7')
+        print('4-actividad8')     
+        print('4-actividad9')
+        print('4-actividad10')  
+        print('4-actividad11')
+        print('4-actividad12')
+        print('4-actividad13')
+
+
+
+
+
   
     def leer_ejecutar_opcion(self):
         self.opcion=int(input('seleccione la opcion:'))
@@ -39,18 +49,20 @@ class Ciclos(object):
                 
             case 3:
                 #bloque principal
-                figura = funciones(0,0,0)
+                figura = Tabla(0)
                 figura.leer_datos()
-                figura.imprimir()
             case 4:
-                pass
+                figura = Tabla()
+                figura.tabla()
             case 5:
                 #bloque principal
-                figura = funciones(0,0,0)
+                figura = Palabra()
                 figura.leer_datos()
                 figura.imprimir()
             case 6:
-                pass
+                #bloque principal
+                figura = Años()
+                figura.leer_datos()
             case 7:
                 pass
             case 8:
