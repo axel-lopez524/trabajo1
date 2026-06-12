@@ -1,6 +1,6 @@
 import math
 
-class funciones:
+class Funciones:
   def __init__(self, x, mu, sigma):
     self.x=x
     self.mu=mu

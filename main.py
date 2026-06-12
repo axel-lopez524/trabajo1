@@ -1,11 +1,14 @@
-from menu.principal import Principal
-def main ():
-    #bloque principal
-    principal = Principal()
-    principal.ejecutar()
+from PyQt5.QtWidgets import QApplication
+from clases_load.load_menu_principal import MenuPrincipal
+import sys
 
+
+
+def main():
+    app = QApplication(sys.argv)
+    menu_principal = MenuPrincipal()
+    menu_principal.show()
+    sys.exit(app.exec_())
     
-    
-if __name__=='__main__':
+if __name__ == '__main__':
     main()
-    
